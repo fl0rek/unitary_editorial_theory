@@ -11,6 +11,27 @@ require("lazy").setup({
       update_notifications = true, -- Enable/disable notification about running `:Lazy update` twice to update pinned plugins
     },
   },
+  {
+    "bassamsdata/namu.nvim",
+    opts = {},
+    mappings = {
+      n = {
+        ["<Leader>ss"] = {
+          function() require("namu").watchtower() end,
+          desc = "Jump to LSP symbol",
+        },
+      },
+    },
+
+    vim.keymap.set("n", "<leader>ss", ":Namu symbols<cr>", {
+      desc = "Jump to LSP symbol",
+      silent = true,
+    }),
+    vim.keymap.set("n", "<leader>sw", ":Namu workspace<cr>", {
+      desc = "LSP Symbols - Workspace",
+      silent = true,
+    }),
+  },
   { import = "community" },
   { import = "plugins" },
 } --[[@as LazySpec]], {
