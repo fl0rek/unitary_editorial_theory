@@ -48,8 +48,30 @@ return {
         settings = {
           ["rust-analyzer"] = {
             cargo = {
-              target = "wasm32-unknown-unknown",
+              --target = "wasm32-unknown-unknown",
+              numThreads = 4,
+              cachePriming = {
+                numThreads = 4,
+              },
+              lru = {
+                capacity = 64,
+              },
             },
+          },
+        },
+      },
+      harper_ls = {
+        settings = {
+          ["harper-ls"] = {
+            linters = {
+              --SentenceCapitalization = false,
+              ToDoHyphen = false,
+              SentenceCapitalization = false,
+            },
+            codeActions = {
+              forceStable = true,
+            },
+            dialect = "British",
           },
         },
       },
