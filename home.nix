@@ -87,6 +87,8 @@ bleopt default_keymap=emacs
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
 
+  programs.uv.enable = true;
+
   programs.kitty = {
     enable = true;
     package = null;
@@ -100,7 +102,7 @@ bleopt default_keymap=emacs
       "bold_font" = "auto";
       "italic_font" = "auto";
       "bold_italic_font" = "auto";
-
+      "cursor_trail" = 10;
     };
     extraConfig = ''
 

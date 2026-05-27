@@ -108,7 +108,7 @@ let
       scan_timeout = 30;
 
       aws = {
-        format = "[$symbol($profile )(($region) )([$duration] )]($style)";
+        format = "[$symbol($profile )(($region) )(\\[$duration\\] )]($style)";
         symbol = "🅰 ";
         style = "bold yellow";
         disabled = false;

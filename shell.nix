@@ -36,6 +36,7 @@ in
     '';
   };
 
+home.sessionVariables =    {PATH = "${PATH}:/opt/cuda/bin";};
   home.shellAliases = aliases;
   home.shell.enableBashIntegration = true;
   home.shell.enableShellIntegration = true;
@@ -57,7 +58,7 @@ in
 
 
   programs.zsh = {
-    enable = true;
+    enable = false;
     enableCompletion = true;
     enableVteIntegration = true;
     shellAliases = aliases;
